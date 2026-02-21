@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DUSENGE Peter Dickson | Portfolio</title>
+    <meta
+      name="description"
+      content="Professional portfolio of DUSENGE Peter Dickson, UI/UX designer and digital creator from Rwanda, Kigali."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="home" class="top-anchor" aria-hidden="true"></div>
+    <div class="page-glow page-glow-left" aria-hidden="true"></div>
+    <div class="page-glow page-glow-right" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="Go to home">
+          <span class="brand-mark">D</span>
+          <span class="brand-text">DUSENGE Peter Dickson</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About me</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contacts</a>
+          <a href="#resume" class="btn btn-small">My Resume</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" aria-label="Introductory section">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Hello, This is me .</p>
+            <h1>
+              <span class="accent">DUSENGE</span> Peter Dickson
+            </h1>
+            <p>
+              I identify myself as a full UI/UX designer. Originated from Rwanda, Kigali with 1+ month of experience.
+            </p>
+
+            <div class="social-row" aria-label="Social links">
+              <a href="#" aria-label="Instagram" class="icon-link">
+                <img class="icon-img" src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="" loading="lazy" decoding="async" />
+              </a>
+              <a href="#" aria-label="Dribbble" class="icon-link">
+                <img class="icon-img" src="https://cdn.simpleicons.org/dribbble/EA4C89" alt="" loading="lazy" decoding="async" />
+              </a>
+              <a href="#" aria-label="LinkedIn" class="icon-link">
+                <img class="icon-img" src="https://cdn.simpleicons.org/linkedin/FFFFFF" alt="" loading="lazy" decoding="async" />
+              </a>
+            </div>
+
+            <a href="#" class="btn">Download CV</a>
+          </div>
+
+          <div class="hero-visual reveal-delay">
+            <div class="avatar-frame">
+              <img
+                src="C:\Users\peter\Downloads\f77f58e1-2756-4f67-9300-5c988a76f68e_Original.JPG"
+                alt="Portrait of DUSENGE Peter Dickson"
+                decoding="async"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="container split-card reveal">
+          <div class="about-visual">
+            <div class="avatar-frame avatar-small">
+              <img
+                src="C:\Users\peter\Downloads\f77f58e1-2756-4f67-9300-5c988a76f68e_Original.JPG"
+                alt="About portrait"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <h2>About Me</h2>
+            <p>
+              "Hi, I'm DUSENGE Peter Dickson, an emerging UI/UX designer dedicated to creating digital experiences that are as intuitive as they are impactful.
+              With a month of hands-on experience, my main purpose is to satisfy clients that are simple and easy to understand and meet user requirements."
+            </p>
+            <div class="stats">
+              <article>
+                <h3>4+</h3>
+                <p>Done projects</p>
+              </article>
+              <article>
+                <h3>1+</h3>
+                <p>Months of experience</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <h2 class="section-title reveal">My <span class="accent">services</span></h2>
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <div class="service-icon">UX</div>
+              <h3>UI/UX Design</h3>
+              <p>Creating simple and understandable designs that are useful and meet user requirements.</p>
+            </article>
+            <article class="service-card reveal-delay">
+              <div class="service-icon">DM</div>
+              <h3>Digital Marketing</h3>
+              <p>Creating simple and understandable designs that are useful and meet user requirements.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section resume" id="resume">
+        <div class="container reveal">
+          <h2 class="section-title">My <span class="accent">Resume</span></h2>
+
+          <div class="resume-tabs" role="tablist" aria-label="Resume sections">
+            <button
+              id="resume-tab-education"
+              class="tab-btn active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="resume-panel-education"
+              tabindex="0"
+            >
+              Educational Background
+            </button>
+            <button
+              id="resume-tab-experience"
+              class="tab-btn"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="resume-panel-experience"
+              tabindex="-1"
+            >
+              Personal Experience
+            </button>
+          </div>
+
+          <div
+            id="resume-panel-education"
+            class="resume-panel active"
+            role="tabpanel"
+            aria-labelledby="resume-tab-education"
+          >
+            <div class="resume-content">
+              <div class="resume-main">
+                <h3>Educational <span class="accent">Background</span></h3>
+                <article class="edu-card resume-entry">
+                  <div class="edu-badge">EDU</div>
+                  <div>
+                    <h4>Mathematics, Economics &amp; Computer</h4>
+                    <p>Sancta Maria Karambo</p>
+                    <p>Rwanda, Gicumbi</p>
+                  </div>
+                  <time datetime="2022">2022-2025</time>
+                </article>
+              </div>
+
+              <div class="resume-side">
+                <h3>Other <span class="accent">Tech Skills</span></h3>
+                <div class="skills-grid">
+                  <span class="skill-pill skill-capcut" role="img" aria-label="CapCut" title="CapCut">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/capcut/000000" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-discord" role="img" aria-label="Discord" title="Discord">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/discord/FFFFFF" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-adobe" role="img" aria-label="Adobe" title="Adobe">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/adobe/FFFFFF" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-instagram" role="img" aria-label="Instagram" title="Instagram">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-microsoft" role="img" aria-label="Microsoft" title="Microsoft">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/microsoft/F25022" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-figma" role="img" aria-label="Figma" title="Figma">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/figma/FFFFFF" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-canva" role="img" aria-label="Canva" title="Canva">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/canva/38BDF8" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-slack" role="img" aria-label="Slack" title="Slack">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/slack/FFFFFF" alt="" loading="lazy" decoding="async" />
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            id="resume-panel-experience"
+            class="resume-panel"
+            role="tabpanel"
+            aria-labelledby="resume-tab-experience"
+            hidden
+          >
+            <div class="resume-content">
+              <div class="resume-main">
+                <h3>Personal <span class="accent">Experience</span></h3>
+                <article class="edu-card resume-entry">
+                  <div class="edu-badge">UX</div>
+                  <div>
+                    <h4>UI/UX Training</h4>
+                    <p>SOLVIT AFRICA</p>
+                    <p>Rwanda, Kigali, Sonatube</p>
+                  </div>
+                  <time datetime="2025">on going</time>
+                </article>
+                <article class="edu-card resume-entry">
+                  <div class="edu-badge">CMU</div>
+                  <div>
+                    <h4>CMU Competition</h4>
+                    <p>Sancta Maria Karambo</p>
+                    <p>Rwanda, Gicumbi</p>
+                  </div>
+                  <time datetime="2022">2022-2025</time>
+                </article>
+              </div>
+
+              <div class="resume-side">
+                <h3>Other <span class="accent">Tech Skills</span></h3>
+                <div class="skills-grid">
+                  <span class="skill-pill skill-capcut" role="img" aria-label="CapCut" title="CapCut">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/capcut/000000" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-discord" role="img" aria-label="Discord" title="Discord">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/discord/FFFFFF" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-adobe" role="img" aria-label="Adobe" title="Adobe">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/adobe/FFFFFF" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-instagram" role="img" aria-label="Instagram" title="Instagram">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-microsoft" role="img" aria-label="Microsoft" title="Microsoft">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/microsoft/F25022" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-figma" role="img" aria-label="Figma" title="Figma">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/figma/FFFFFF" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-canva" role="img" aria-label="Canva" title="Canva">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/canva/38BDF8" alt="" loading="lazy" decoding="async" />
+                  </span>
+                  <span class="skill-pill skill-slack" role="img" aria-label="Slack" title="Slack">
+                    <img class="skill-icon" src="https://cdn.simpleicons.org/slack/FFFFFF" alt="" loading="lazy" decoding="async" />
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <h2 class="section-title reveal">My Projects</h2>
+
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=80" alt="Mobile music app design" loading="lazy" decoding="async" />
+              <div class="project-overlay"><p>Fitness App</p></div>
+            </article>
+            <article class="project-card reveal-delay">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Web dashboard on laptop" loading="lazy" decoding="async" />
+              <div class="project-overlay"><p>Flower Selling App</p></div>
+            </article>
+            <article class="project-card reveal">
+              <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1200&q=80" alt="Mobile showcase design" loading="lazy" decoding="async" />
+              <div class="project-overlay"><p>Trip booking App</p></div>
+            </article>
+            <article class="project-card reveal-delay">
+              <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80" alt="Laptop website showcase" loading="lazy" decoding="async" />
+              <div class="project-overlay"><p>E learning Website </p></div>
+            </article>
+            <article class="project-card reveal">
+              <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=1200&q=80" alt="Phone app cards" loading="lazy" decoding="async" />
+              <div class="project-overlay"><p>Interior Design App</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="blog">
+        <div class="container">
+          <h2 class="section-title reveal">My Blog</h2>
+
+          <article class="blog-card reveal">
+            <h3>HOW I MADE MY PORTFOLIO</h3>
+            <p>
+              Some tips I really find interesting is this: first of all you must gather all your information. Here I mean every information that you assess that is related with the portfolio you want to make. This will increase your speed and avoid time wastage.
+            </p>
+          </article>
+
+          <article class="blog-card reveal-delay">
+            <h3>How I Make My Designs</h3>
+            <p>
+              To start I use paper so you can visualize what you want and redesign using frames where you can check. If you are going in accordance with what you have planned this will make your design accurate and look good.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="container">
+          <h2 class="section-title reveal">My <span class="accent">Contacts</span></h2>
+          <p class="contact-intro reveal-delay">
+            In case you have a project and yet want it to be done, or want to connect with me, contact me or tell me.
+          </p>
+
+          <div class="contact-grid reveal">
+            <form class="contact-form" action="#" method="post">
+              <label for="name">Names</label>
+              <input id="name" name="name" type="text" required />
+
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+
+            <aside class="contact-aside">
+              <h3>Other Platforms</h3>
+              <p>You can also follow me</p>
+
+              <div class="platform-grid">
+                <a href="#" aria-label="Instagram">
+                  <img class="icon-img" src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="" loading="lazy" decoding="async" />
+                </a>
+                <a href="#" aria-label="WhatsApp">
+                  <img class="icon-img" src="https://cdn.simpleicons.org/whatsapp/FFFFFF" alt="" loading="lazy" decoding="async" />
+                </a>
+                <a href="#" aria-label="Behance">
+                  <img class="icon-img" src="https://cdn.simpleicons.org/behance/FFFFFF" alt="" loading="lazy" decoding="async" />
+                </a>
+                <a href="#" aria-label="GitHub">
+                  <img class="icon-img" src="https://cdn.simpleicons.org/github/111111" alt="" loading="lazy" decoding="async" />
+                </a>
+                <a href="#" aria-label="Dribbble">
+                  <img class="icon-img" src="https://cdn.simpleicons.org/dribbble/EA4C89" alt="" loading="lazy" decoding="async" />
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <img class="icon-img" src="https://cdn.simpleicons.org/linkedin/FFFFFF" alt="" loading="lazy" decoding="async" />
+                </a>
+                <a href="#" aria-label="X">
+                  <img class="icon-img" src="https://cdn.simpleicons.org/x/FFFFFF" alt="" loading="lazy" decoding="async" />
+                </a>
+              </div>
+
+              <strong>Peter Dickson</strong>
+            </aside>
+          </div>
+
+          <div class="contact-bar reveal-delay">
+            <p><span>TEL</span> 0793086751</p>
+            <p><span>LOC</span> Rwanda, Kigali, Kicukiro </p>
+            <p><span>MAIL</span>peterdickson055@gmail.com</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Copyright 2025 all rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">
+            <img class="icon-img" src="https://cdn.simpleicons.org/facebook/FFFFFF" alt="" loading="lazy" decoding="async" />
+          </a>
+          <a href="#" aria-label="Instagram">
+            <img class="icon-img" src="https://cdn.simpleicons.org/instagram/FFFFFF" alt="" loading="lazy" decoding="async" />
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <img class="icon-img" src="https://cdn.simpleicons.org/linkedin/FFFFFF" alt="" loading="lazy" decoding="async" />
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">&uarr;</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
